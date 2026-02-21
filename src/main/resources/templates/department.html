@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+
+<html xmlns:th="http://www.thymeleaf.org">
+
+  <head>
+    <title>Department Page</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+    <link rel="stylesheet" type="text/css" media="all" 
+          href="../../css/gtvg.css" th:href="@{/css/gtvg.css}" />
+          
+    <!-- Bootstrap CSS -->
+    <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" type="text/css" media="all" href="../../css/gtvg.css" th:href="@{/css/gtvg.css}" />
+    <style>
+    
+    body{
+        background-color: #e6f2ff;
+        }
+        table {
+            border-collapse: collapse;
+            width: 80%;
+            margin: 20px auto;
+        }
+
+        th, td {
+            border: 1px solid #dddddd;
+            text-align: left;
+            padding: 8px;
+        }
+
+        th {
+            background-color: #f2f2f2;
+        }
+
+        .update-button {
+            background-color: #007bff;
+            color: #fff;
+            border: none;
+            padding: 8px 16px;
+            border-radius: 4px;
+            cursor: pointer;
+            text-decoration: none;
+        }
+
+        .update-button:hover {
+            background-color: #0056b3;
+        }
+    </style>       
+  </head>
+
+  <body>
+  
+   <h1> Department Details</h1>
+  
+    <a class="update-button" th:href="@{/insert_department}">Insert Department</a>
+   <table border = "5" style="width:80%;">
+<thread>
+<tr>
+<th>DepartmentID</th>
+<th>Name</th>
+<th>Head</th>
+</tr>
+</thread>
+<tbody>
+<tr th:each="department:${department}">
+<td th:text=${department.departmentID}></td>
+<td th:text=${department.name}></td>
+<td th:text=${department.head}></td>
+
+
+</tr>
+</tbody>
+
+  </table>
+  
+  </body>
+
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

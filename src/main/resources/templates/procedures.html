@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+
+<html xmlns:th="http://www.thymeleaf.org">
+
+  <head>
+    <title>Procedures Page</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+    <link rel="stylesheet" type="text/css" media="all" 
+          href="../../css/gtvg.css" th:href="@{/css/gtvg.css}" />
+          
+    <!-- Bootstrap CSS -->
+    <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" type="text/css" media="all" href="../../css/gtvg.css" th:href="@{/css/gtvg.css}" />
+    <style>
+    
+    body{
+        background-color: #e6f2ff;
+        }
+        table {
+            border-collapse: collapse;
+            width: 80%;
+            margin: 20px auto;
+        }
+
+        th, td {
+            border: 1px solid #dddddd;
+            text-align: left;
+            padding: 8px;
+        }
+
+        th {
+            background-color: #f2f2f2;
+        }
+
+        .update-button {
+            background-color: #007bff;
+            color: #fff;
+            border: none;
+            padding: 8px 16px;
+            border-radius: 4px;
+            cursor: pointer;
+            text-decoration: none;
+        }
+
+        .update-button:hover {
+            background-color: #0056b3;
+        }
+    </style>       
+  </head>
+
+  <body>
+  
+   <h1> Procedures Details</h1>
+  
+    <a class="update-button" th:href="@{/insert_procedure}">Insert Procedure</a>
+   <table border = "5" style="width:80%;">
+<thread>
+<tr>
+<th>Code</th>
+<th>Name</th>
+<th>Cost</th>
+<th>Action</th>
+</tr>
+</thread>
+<tbody>
+<tr th:each="procedures:${procedures}">
+<td th:text=${procedures.code}></td>
+<td th:text=${procedures.name}></td>
+<td th:text=${procedures.cost}></td>
+<td><a class="update-button" th:href="@{/update_procedure}">Update Cost</a></td>
+
+</tr>
+</tbody>
+
+  </table>
+  
+  </body>
+
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,110 @@
+ <!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+  <head>
+    <title>HomePage</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+    <link rel="stylesheet" type="text/css" media="all" 
+          href="../../css/gtvg.css" th:href="@{/css/gtvg.css}" />   
+          
+    <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+    		 
+       body {
+            background-image: url('https://www.softclinicsoftware.com/wp-content/uploads/2022/04/digital-composite-doctor-with-white-graph-with-flare-against-blurry-background-with-light-blue-overlay.jpg');
+            background-size: cover;
+            background-repeat: no-repeat;
+            background-position: center;
+            height: 100vh; /* Ensure the background covers the entire viewport */
+        }
+        
+        @keyframes fadeIn {
+            from {
+                opacity: 19;
+            }
+            to {
+                opacity: 11;
+            }
+        }
+    		
+    
+    	.card-button{
+    				cursor: pointer;
+    		}
+    </style>          
+  </head>
+  
+ <body>
+<div class="container-fluid">
+    <div class="row">
+        <div class="col-lg-12">
+            <div class="card-container">
+                <div class="container mt-5">
+                    <h1 class="text-center text-white mb-4">Hospital Management System</h1>
+                    <div class="row">
+                        <div class="col-lg-3 col-md-6 mb-4">
+                            <div class="card">
+                                <div class="card-body card-button" onclick="location.href='/patient';">
+                                    <h5 class="card-title">Patient</h5>
+                                    <a th:href="patient">Click here to view patient details.</a>
+                                   
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-3 col-md-6 mb-4">
+                            <div class="card">
+                            
+                                <div class="card-body card-button" onclick="location.href='/physician';">
+                                    <h5 class="card-title">Physician</h5>
+                                    <a th:href="physician">Click here to view physician details.</a>
+                                    
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-3 col-md-6 mb-4">
+                            <div class="card">
+                                <div class="card-body card-button" onclick="location.href='/procedure';">
+                                    <h5 class="card-title">Procedure</h5>
+                                   <a href="procedures">Click here to view procedure details.</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-3 col-md-6 mb-4">
+                            <div class="card">
+                                <div class="card-body card-button" onclick="location.href='/nurse';">
+                                    <h5 class="card-title">Nurse</h5>
+                                    <a th:href="nurse">Click here to view nurse details.</a>
+                                    
+                                </div>
+                            </div>
+                        </div>
+                        <!-- New card for Department -->
+                        <div class="col-lg-3 col-md-6 mb-4">
+                            <div class="card">
+                                <div class="card-body card-button" onclick="location.href='/department';">
+                                    <h5 class="card-title">Department</h5>
+                                    <a th:href="department">Click here to view department details.</a>
+                                   
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Bootstrap JS -->
+<script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+<!-- jQuery -->
+<script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+</body>
+</html>
+  
+  
+  
+
+
+
+
+
